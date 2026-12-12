@@ -1,4 +1,4 @@
-"""Train four-sensor preliminary classifiers on the existing train/test files.
+﻿"""Train four-sensor preliminary classifiers on the existing train/test files.
 
 This adds alternative sensor-only models without replacing the full-feature
 classifiers or their reports. Results remain labeled as augmented benchmark
@@ -28,12 +28,12 @@ REPORT_DIR = ROOT / "reports" / "product_models"
 DATASETS = {
     "oyster": {
         "train": ROOT / "data/raw/oyster/data_aug_full_rule_50k_train.csv",
-        "test": ROOT / "data/raw/oyster/data_aug_full_rule_50k_test(1).csv",
+        "test": ROOT / "data/raw/oyster/data_aug_full_rule_50k_test.csv",
         "features": ["Nhiệt độ nước biển", "pH", "DO", "Độ mặn"],
     },
     "cobia": {
-        "train": ROOT / "data/raw/cobia/data_aug_full_rule_50k_train(1).csv",
-        "test": ROOT / "data/raw/cobia/data_aug_full_rule_50k_test(2).csv",
+        "train": ROOT / "data/raw/cobia/data_aug_full_rule_50k_train.csv",
+        "test": ROOT / "data/raw/cobia/data_aug_full_rule_50k_test.csv",
         "features": ["Độ mặn", "pH", "Nhiệt độ nước biển", "DO"],
     },
 }

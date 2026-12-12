@@ -1,5 +1,5 @@
-{
-    "file_name": "data_aug_full_rule_50k_train(1).csv",
+﻿{
+    "file_name": "data_aug_full_rule_50k_train.csv",
     "rows": 40000,
     "columns": 21,
     "column_names": [

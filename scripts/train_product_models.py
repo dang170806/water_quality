@@ -1,4 +1,4 @@
-"""Train deployable Oyster/Cobia classifiers and sensor imputation models.
+﻿"""Train deployable Oyster/Cobia classifiers and sensor imputation models.
 
 The source files are explicitly named as rule-based augmented data. Reports
 and model manifests retain that limitation; no score_overall field is used as
@@ -33,13 +33,13 @@ REPORT_DIR = ROOT / "reports" / "product_models"
 DATASETS = {
     "oyster": {
         "train": ROOT / "data/raw/oyster/data_aug_full_rule_50k_train.csv",
-        "test": ROOT / "data/raw/oyster/data_aug_full_rule_50k_test(1).csv",
+        "test": ROOT / "data/raw/oyster/data_aug_full_rule_50k_test.csv",
         "sensors": ["Nhiệt độ nước biển", "pH", "DO", "Độ mặn"],
         "imputation_targets": ["TSS", "NH3", "BOD5"],
     },
     "cobia": {
-        "train": ROOT / "data/raw/cobia/data_aug_full_rule_50k_train(1).csv",
-        "test": ROOT / "data/raw/cobia/data_aug_full_rule_50k_test(2).csv",
+        "train": ROOT / "data/raw/cobia/data_aug_full_rule_50k_train.csv",
+        "test": ROOT / "data/raw/cobia/data_aug_full_rule_50k_test.csv",
         "sensors": ["Độ mặn", "pH", "Nhiệt độ nước biển", "DO"],
         "imputation_targets": [
             "Tổng chất rắn lơ lửng (TSS)",

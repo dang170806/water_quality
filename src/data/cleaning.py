@@ -1,4 +1,4 @@
-
+﻿
 import pandas as pd
 import numpy as np
 
@@ -21,15 +21,15 @@ FILES = {
     ),
 
     "oyster_test": (
-        RAW / "oyster/data_aug_full_rule_50k_test(1).csv"
+        RAW / "oyster/data_aug_full_rule_50k_test.csv"
     ),
 
     "cobia_train": (
-        RAW / "cobia/data_aug_full_rule_50k_train(1).csv"
+        RAW / "cobia/data_aug_full_rule_50k_train.csv"
     ),
 
     "cobia_test": (
-        RAW / "cobia/data_aug_full_rule_50k_test(2).csv"
+        RAW / "cobia/data_aug_full_rule_50k_test.csv"
     )
 }
 

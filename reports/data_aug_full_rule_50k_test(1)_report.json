@@ -1,5 +1,5 @@
-{
-    "file_name": "data_aug_full_rule_50k_test(1).csv",
+﻿{
+    "file_name": "data_aug_full_rule_50k_test.csv",
     "rows": 10000,
     "columns": 23,
     "column_names": [

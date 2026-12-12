@@ -1,4 +1,4 @@
-{
+﻿{
   "oyster": {
     "model_id": "oyster_histgradient_v1",
     "species": "oyster",
@@ -121,7 +121,7 @@
     "training_rows": 40000,
     "evaluation_rows": 10000,
     "dataset_train": "data/raw/oyster/data_aug_full_rule_50k_train.csv",
-    "dataset_test": "data/raw/oyster/data_aug_full_rule_50k_test(1).csv",
+    "dataset_test": "data/raw/oyster/data_aug_full_rule_50k_test.csv",
     "provenance": "rule-based augmented dataset; not field sensor validation",
     "metrics": {
       "Species": "oyster",
@@ -344,7 +344,7 @@
       "training_rows": 40000,
       "evaluation_rows": 10000,
       "dataset_train": "data/raw/oyster/data_aug_full_rule_50k_train.csv",
-      "dataset_test": "data/raw/oyster/data_aug_full_rule_50k_test(1).csv",
+      "dataset_test": "data/raw/oyster/data_aug_full_rule_50k_test.csv",
       "provenance": "rule-based augmented dataset; sensor-only benchmark; not field validation",
       "metrics": {
         "Species": "oyster",
@@ -496,8 +496,8 @@
     ],
     "training_rows": 40000,
     "evaluation_rows": 10000,
-    "dataset_train": "data/raw/cobia/data_aug_full_rule_50k_train(1).csv",
-    "dataset_test": "data/raw/cobia/data_aug_full_rule_50k_test(2).csv",
+    "dataset_train": "data/raw/cobia/data_aug_full_rule_50k_train.csv",
+    "dataset_test": "data/raw/cobia/data_aug_full_rule_50k_test.csv",
     "provenance": "rule-based augmented dataset; not field sensor validation",
     "metrics": {
       "Species": "cobia",
@@ -719,8 +719,8 @@
       ],
       "training_rows": 40000,
       "evaluation_rows": 10000,
-      "dataset_train": "data/raw/cobia/data_aug_full_rule_50k_train(1).csv",
-      "dataset_test": "data/raw/cobia/data_aug_full_rule_50k_test(2).csv",
+      "dataset_train": "data/raw/cobia/data_aug_full_rule_50k_train.csv",
+      "dataset_test": "data/raw/cobia/data_aug_full_rule_50k_test.csv",
       "provenance": "rule-based augmented dataset; sensor-only benchmark; not field validation",
       "metrics": {
         "Species": "cobia",
