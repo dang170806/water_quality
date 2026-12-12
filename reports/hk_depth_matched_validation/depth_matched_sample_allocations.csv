@@ -1,0 +1,28 @@
+﻿Fold,Evaluation_Label,Depth,Matched_Samples_Per_Cohort
+validate_2010_2012,Không nuôi được,Bottom Water,330
+validate_2010_2012,Không nuôi được,Middle Water,291
+validate_2010_2012,Không nuôi được,Surface Water,336
+validate_2010_2012,Nuôi được,Bottom Water,191
+validate_2010_2012,Nuôi được,Middle Water,347
+validate_2010_2012,Nuôi được,Surface Water,419
+validate_2010_2012,Trung tính,Bottom Water,327
+validate_2010_2012,Trung tính,Middle Water,316
+validate_2010_2012,Trung tính,Surface Water,314
+validate_2015_2017,Không nuôi được,Bottom Water,1105
+validate_2015_2017,Không nuôi được,Middle Water,956
+validate_2015_2017,Không nuôi được,Surface Water,1106
+validate_2015_2017,Nuôi được,Bottom Water,747
+validate_2015_2017,Nuôi được,Middle Water,1149
+validate_2015_2017,Nuôi được,Surface Water,1271
+validate_2015_2017,Trung tính,Bottom Water,1104
+validate_2015_2017,Trung tính,Middle Water,1020
+validate_2015_2017,Trung tính,Surface Water,1043
+validate_2018_2019,Không nuôi được,Bottom Water,1171
+validate_2018_2019,Không nuôi được,Middle Water,970
+validate_2018_2019,Không nuôi được,Surface Water,1157
+validate_2018_2019,Nuôi được,Bottom Water,785
+validate_2018_2019,Nuôi được,Middle Water,1208
+validate_2018_2019,Nuôi được,Surface Water,1305
+validate_2018_2019,Trung tính,Bottom Water,1118
+validate_2018_2019,Trung tính,Middle Water,1076
+validate_2018_2019,Trung tính,Surface Water,1104

@@ -1,0 +1,9 @@
+                 precision    recall  f1-score   support
+
+Không nuôi được       0.89      0.70      0.79      6515
+      Nuôi được       0.62      0.78      0.69      1028
+     Trung tính       0.71      0.85      0.78      5881
+
+       accuracy                           0.77     13424
+      macro avg       0.74      0.78      0.75     13424
+   weighted avg       0.79      0.77      0.77     13424

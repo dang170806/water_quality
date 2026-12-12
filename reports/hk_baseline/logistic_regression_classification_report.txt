@@ -1,0 +1,11 @@
+Model: Logistic Regression
+
+                 precision    recall  f1-score   support
+
+Không nuôi được       0.89      0.69      0.78     11969
+     Trung tính       0.50      0.60      0.54      5413
+      Nuôi được       0.42      0.79      0.54      1837
+
+       accuracy                           0.67     19219
+      macro avg       0.60      0.69      0.62     19219
+   weighted avg       0.73      0.67      0.69     19219

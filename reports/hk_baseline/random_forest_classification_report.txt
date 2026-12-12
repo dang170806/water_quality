@@ -1,0 +1,11 @@
+Model: Random Forest
+
+                 precision    recall  f1-score   support
+
+Không nuôi được       0.98      0.81      0.89     11969
+     Trung tính       0.70      0.92      0.79      5413
+      Nuôi được       0.70      0.85      0.77      1837
+
+       accuracy                           0.84     19219
+      macro avg       0.79      0.86      0.82     19219
+   weighted avg       0.87      0.84      0.85     19219

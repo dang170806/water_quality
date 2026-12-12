@@ -1,0 +1,28 @@
+,dtype,missing_count,missing_percent,unique_count
+Water Control Zone,str,0,0.0,10
+Station,str,0,0.0,94
+Dates,datetime64[us],0,0.0,5026
+Sample No,int64,0,0.0,1
+Depth,str,0,0.0,3
+Unionised Ammonia (mg/L),float64,0,0.0,179
+Temperature (°C),float64,0,0.0,236
+Suspended Solids (mg/L),float64,0,0.0,223
+Secchi Disc Depth (M),float64,0,0.0,126
+Salinity (psu),float64,0,0.0,373
+pH,float64,0,0.0,49
+Orthophosphate Phosphorus (mg/L),float64,0,0.0,314
+Faecal Coliforms (cfu/100mL),float64,0,0.0,436
+Dissolved Oxygen (mg/L),float64,0,0.0,180
+5-day Biochemical Oxygen Demand (mg/L),float64,0,0.0,136
+Sed_Station,str,0,0.0,60
+Zinc (mg/kg),float64,0,0.0,133
+Total Cyanide (mg/kg),float64,0,0.0,19
+Mercury (mg/kg),float64,0,0.0,142
+Lead (mg/kg),float64,0,0.0,116
+Copper (mg/kg),float64,0,0.0,180
+Chromium (mg/kg),float64,0,0.0,129
+Chemical Oxygen Demand (mg/kg),float64,0,0.0,103
+Cadmium (mg/kg),float64,0,0.0,84
+Arsenic (mg/kg),float64,0,0.0,119
+Final_Score,float64,0,0.0,37310
+Evaluation_Label,str,0,0.0,3

@@ -1,0 +1,24 @@
+,dtype,missing_count,missing_percent,unique_count
+Nhiệt độ nước biển,float64,0,0.0,9864
+pH,float64,0,0.0,9731
+DO,float64,0,0.0,9819
+Độ mặn,float64,0,0.0,9893
+Độ trong,float64,0,0.0,9848
+TSS,float64,0,0.0,9868
+CN-,float64,0,0.0,9826
+Coliform,float64,0,0.0,9838
+As,float64,0,0.0,9858
+Hg,float64,0,0.0,9768
+Pb,float64,0,0.0,9836
+Cd,float64,0,0.0,8960
+Cu,float64,0,0.0,9837
+Zn,float64,0,0.0,9924
+Cr,float64,0,0.0,9836
+Độ kiềm,float64,0,0.0,10000
+H2S,float64,0,0.0,9995
+Nhiệt độ không khí,float64,0,0.0,10000
+BOD5,float64,0,0.0,10000
+COD,float64,0,0.0,10000
+NH3,float64,0,0.0,9987
+score_overall,float64,0,0.0,353
+label3,str,0,0.0,3

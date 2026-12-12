@@ -1,0 +1,22 @@
+,dtype,missing_count,missing_percent,unique_count
+Độ mặn,float64,0,0.0,37011
+pH,float64,0,0.0,33568
+Nhiệt độ nước biển,float64,0,0.0,33646
+DO,float64,0,0.0,33108
+Tổng chất rắn lơ lửng (TSS),float64,0,0.0,39349
+Amoni (NH4+),float64,0,0.0,39047
+Phosphat (PO43- tính theo P),float64,0,0.0,38308
+Florua (F-),float64,0,0.0,35830
+Xianua (CN-),float64,0,0.0,38992
+Asen (As),float64,0,0.0,39204
+Cadimi (Cd),float64,0,0.0,37260
+Chì (Pb),float64,0,0.0,39615
+Crom VI (Cr6+),float64,0,0.0,39564
+Tổng Crom,float64,0,0.0,34980
+Đồng (Cu),float64,0,0.0,38074
+Kẽm (Zn),float64,0,0.0,35409
+Mangan (Mn),float64,0,0.0,36528
+Sắt (Fe),float64,0,0.0,39535
+Tổng dầu mỡ khoáng,float64,0,0.0,39191
+score_overall,float64,0,0.0,605
+label3,str,0,0.0,3

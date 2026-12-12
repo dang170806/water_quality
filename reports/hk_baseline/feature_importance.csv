@@ -1,0 +1,14 @@
+﻿Feature,Importance
+numeric__Temperature (°C),0.22395065759897625
+numeric__Secchi Disc Depth (M),0.15902634333839336
+numeric__Dissolved Oxygen (mg/L),0.14898072322264588
+numeric__Faecal Coliforms (cfu/100mL),0.12871851166124812
+numeric__Orthophosphate Phosphorus (mg/L),0.07567586664187163
+numeric__Salinity (psu),0.0624501050951278
+numeric__Suspended Solids (mg/L),0.057470303773380624
+numeric__pH,0.051711618831896435
+numeric__5-day Biochemical Oxygen Demand (mg/L),0.038795326684026465
+numeric__Unionised Ammonia (mg/L),0.03647955255067867
+categorical__Depth_Bottom Water,0.0060323367806150285
+categorical__Depth_Surface Water,0.005409539130348996
+categorical__Depth_Middle Water,0.005299114690790823

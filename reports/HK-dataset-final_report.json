@@ -1,0 +1,174 @@
+{
+    "file_name": "HK-dataset-final.csv",
+    "rows": 96094,
+    "columns": 27,
+    "column_names": [
+        "Water Control Zone",
+        "Station",
+        "Dates",
+        "Sample No",
+        "Depth",
+        "Unionised Ammonia (mg/L)",
+        "Temperature (°C)",
+        "Suspended Solids (mg/L)",
+        "Secchi Disc Depth (M)",
+        "Salinity (psu)",
+        "pH",
+        "Orthophosphate Phosphorus (mg/L)",
+        "Faecal Coliforms (cfu/100mL)",
+        "Dissolved Oxygen (mg/L)",
+        "5-day Biochemical Oxygen Demand (mg/L)",
+        "Sed_Station",
+        "Zinc (mg/kg)",
+        "Total Cyanide (mg/kg)",
+        "Mercury (mg/kg)",
+        "Lead (mg/kg)",
+        "Copper (mg/kg)",
+        "Chromium (mg/kg)",
+        "Chemical Oxygen Demand (mg/kg)",
+        "Cadmium (mg/kg)",
+        "Arsenic (mg/kg)",
+        "Final_Score",
+        "Evaluation_Label"
+    ],
+    "dtypes": {
+        "Water Control Zone": "str",
+        "Station": "str",
+        "Dates": "str",
+        "Sample No": "int64",
+        "Depth": "str",
+        "Unionised Ammonia (mg/L)": "float64",
+        "Temperature (°C)": "float64",
+        "Suspended Solids (mg/L)": "float64",
+        "Secchi Disc Depth (M)": "float64",
+        "Salinity (psu)": "float64",
+        "pH": "float64",
+        "Orthophosphate Phosphorus (mg/L)": "float64",
+        "Faecal Coliforms (cfu/100mL)": "float64",
+        "Dissolved Oxygen (mg/L)": "float64",
+        "5-day Biochemical Oxygen Demand (mg/L)": "float64",
+        "Sed_Station": "str",
+        "Zinc (mg/kg)": "float64",
+        "Total Cyanide (mg/kg)": "float64",
+        "Mercury (mg/kg)": "float64",
+        "Lead (mg/kg)": "float64",
+        "Copper (mg/kg)": "float64",
+        "Chromium (mg/kg)": "float64",
+        "Chemical Oxygen Demand (mg/kg)": "float64",
+        "Cadmium (mg/kg)": "float64",
+        "Arsenic (mg/kg)": "float64",
+        "Final_Score": "float64",
+        "Evaluation_Label": "str"
+    },
+    "missing": {
+        "Water Control Zone": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Station": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Dates": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Sample No": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Depth": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Unionised Ammonia (mg/L)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Temperature (°C)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Suspended Solids (mg/L)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Secchi Disc Depth (M)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Salinity (psu)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "pH": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Orthophosphate Phosphorus (mg/L)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Faecal Coliforms (cfu/100mL)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Dissolved Oxygen (mg/L)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "5-day Biochemical Oxygen Demand (mg/L)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Sed_Station": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Zinc (mg/kg)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Total Cyanide (mg/kg)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Mercury (mg/kg)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Lead (mg/kg)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Copper (mg/kg)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Chromium (mg/kg)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Chemical Oxygen Demand (mg/kg)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Cadmium (mg/kg)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Arsenic (mg/kg)": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Final_Score": {
+            "count": 0,
+            "percent": 0.0
+        },
+        "Evaluation_Label": {
+            "count": 0,
+            "percent": 0.0
+        }
+    },
+    "duplicate_rows": 0
+}
